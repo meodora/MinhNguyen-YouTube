@@ -200,7 +200,7 @@ class SearchFragment : Fragment(R.layout.fragment_search) {
     private fun confirmDeleteHistoryItem(keyword: String) {
         AlertDialog.Builder(requireContext())
             .setTitle("Xóa khỏi lịch sử tìm kiếm?")
-            .setMessage("Xóa từ khóa "$keyword" khỏi gợi ý tìm kiếm gần đây?")
+            .setMessage("Xóa từ khóa \"$keyword\" khỏi gợi ý tìm kiếm gần đây?")
             .setPositiveButton("Xóa") { _, _ ->
                 VideoRepository.removeRecentSearch(requireContext(), keyword)
                 showRecentSearchSuggestions()
