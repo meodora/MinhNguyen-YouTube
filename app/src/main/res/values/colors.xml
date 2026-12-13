@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="nine_pink_primary">#FF1A6B</color>
+    <color name="nine_pink_accent">#FF3B7F</color>
+    <color name="nine_bg_top">#1F1319</color>
+    <color name="nine_bg_center">#593243</color>
+    <color name="nine_bg_bottom">#B8899B</color>
+
+    <color name="glass_card_bg">#3322181D</color>
+    <color name="glass_card_stroke">#33FFFFFF</color>
+    <color name="glass_nav_bg">#E6F4EBF0</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#D9FFFFFF</color>
+    <color name="text_muted">#99FFFFFF</color>
+</resources>
